@@ -1,0 +1,51 @@
+{
+  "report_name": "repaired_quality",
+  "total_rows": 23,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "row_count_positive",
+      "passed": true,
+      "details": {
+        "row_count": 23
+      }
+    },
+    {
+      "name": "paper_id_not_null",
+      "passed": true,
+      "details": {
+        "null_paper_ids": 0
+      }
+    },
+    {
+      "name": "paper_id_unique",
+      "passed": true,
+      "details": {
+        "duplicate_paper_ids": 0
+      }
+    },
+    {
+      "name": "title_not_null",
+      "passed": true,
+      "details": {
+        "null_titles": 0
+      }
+    },
+    {
+      "name": "summary_length",
+      "passed": true,
+      "details": {
+        "min_summary_chars": 80,
+        "too_short_rows": 0
+      }
+    },
+    {
+      "name": "freshness_threshold",
+      "passed": true,
+      "details": {
+        "threshold_days": 180,
+        "stale_rows": 0
+      }
+    }
+  ]
+}

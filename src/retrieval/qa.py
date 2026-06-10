@@ -1,11 +1,11 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-import re
 
 from core.config import Settings
-from core.utils import first_sentence
+from core.utils import normalize_whitespace
 from retrieval.index import LocalEmbeddingIndex, SearchResult
+from retrieval.llm import build_llm
 
 
 @dataclass(frozen=True)
@@ -17,36 +17,63 @@ class AnswerResult:
     retrieved_titles: list[str]
 
 
-def _extract_answer(question: str, top_result: SearchResult) -> str:
-    lowered = question.lower()
-    metadata = top_result.metadata
-    if "who authored" in lowered or "list the authors" in lowered:
-        return metadata["authors_joined"]
-    if "when was" in lowered or "publication date" in lowered or "published on" in lowered:
-        return metadata["published"]
-    if "what categories" in lowered:
-        return metadata["categories_joined"]
-    return first_sentence(metadata["summary"])
+def _build_context(results: list[SearchResult]) -> str:
+    blocks: list[str] = []
+    for index, result in enumerate(results, start=1):
+        metadata = result.metadata
+        blocks.append(
+            "\n".join(
+                [
+                    f"[Document {index}]",
+                    f"paper_id: {result.paper_id}",
+                    f"title: {result.title}",
+                    f"published: {metadata.get('published', '')}",
+                    f"authors: {metadata.get('authors_joined', '')}",
+                    f"categories: {metadata.get('categories_joined', '')}",
+                    f"summary: {metadata.get('summary', '')}",
+                ]
+            )
+        )
+    return "\n\n".join(blocks)
+
+
+def _extract_text_content(response) -> str:
+    content = getattr(response, "content", response)
+    if isinstance(content, list):
+        text_parts: list[str] = []
+        for item in content:
+            if isinstance(item, dict):
+                text_parts.append(str(item.get("text", "")))
+            else:
+                text_parts.append(str(item))
+        return normalize_whitespace(" ".join(part for part in text_parts if part))
+    return normalize_whitespace(str(content))
+
+
+def _answer_from_context(question: str, settings: Settings, retrieved: list[SearchResult]) -> str:
+    prompt = f"""
+Answer the question using only the retrieved paper contexts.
+
+Rules:
+- Use only supported facts from the contexts.
+- If the answer is not supported, reply exactly: I don't know from the indexed corpus.
+- Keep the answer concise.
+
+Question: {question}
+
+Retrieved contexts:
+{_build_context(retrieved)}
+""".strip()
+    llm = build_llm(settings=settings, temperature=0.0)
+    return _extract_text_content(llm.invoke(prompt))
 
 
 def answer_question(question: str, settings: Settings, index: LocalEmbeddingIndex, top_k: int | None = None) -> AnswerResult:
-    title_match = re.search(r"'([^']+)'", question)
-    exact = index.lookup(title_match.group(1)) if title_match else None
     retrieved = index.search(question, top_k=top_k)
-    if exact:
-        exact_result = SearchResult(
-            paper_id=exact["paper_id"],
-            title=exact["title"],
-            score=1.0,
-            content=exact["content"],
-            metadata=exact["metadata"],
-        )
-        deduped = [exact_result] + [item for item in retrieved if item.paper_id != exact_result.paper_id]
-        retrieved = deduped[: (top_k or settings.top_k)]
     if not retrieved:
         answer = "I don't know from the indexed corpus."
     else:
-        answer = _extract_answer(question, retrieved[0])
+        answer = _answer_from_context(question, settings, retrieved)
     return AnswerResult(
         question=question,
         answer=answer,

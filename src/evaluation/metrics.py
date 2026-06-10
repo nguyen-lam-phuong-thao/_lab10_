@@ -12,6 +12,7 @@ from pydantic import BaseModel, Field
 
 from core.config import Settings
 from core.utils import normalize_whitespace, read_json, write_json
+from evaluation.testset import compute_test_set_metadata
 from retrieval.embeddings import MiniLMEmbeddings
 from retrieval.index import LocalEmbeddingIndex
 from retrieval.llm import build_llm
@@ -108,6 +109,7 @@ def evaluate_pipeline(
     answers_output_path,
 ) -> EvaluationBundle:
     test_set = read_json(test_set_path)
+    test_set_metadata = compute_test_set_metadata(test_set, output_path=test_set_path)
     answers: list[dict[str, Any]] = []
 
     for item in test_set:
@@ -136,6 +138,7 @@ def evaluate_pipeline(
         "mean_token_f1": mean(item["token_f1"] for item in answers),
         "judge_accuracy": mean(1.0 if item["judge"]["correct"] else 0.0 for item in answers),
         "mean_judge_score": mean(item["judge"]["score"] for item in answers),
+        **test_set_metadata,
     }
     summary["ragas"] = _run_ragas(settings, answers)
 

@@ -1,0 +1,14 @@
+{
+  "samples": 18,
+  "retrieval_hit_rate": 0.6111111111111112,
+  "mean_token_f1": 0.2457203610706855,
+  "judge_accuracy": 0.2222222222222222,
+  "mean_judge_score": 1.7777777777777777,
+  "test_set_size": 18,
+  "test_set_path": "D:\\thao\\d\\Vin-AI\\Day-10-Data-Pipeline-Data-Observability\\data\\eval\\test_set.json",
+  "schema_version": "v2",
+  "test_set_signature": "762d4cf0db9ab7efe644f88063b455745a923238a8a8938b44873b9612e8d90d",
+  "ragas": {
+    "skipped": "Set RUN_RAGAS=1 to enable the slower Ragas pass."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "input_rows": 23,
+  "output_rows": 23,
+  "steps": [
+    {
+      "action": "drop_latest_records",
+      "count": 2,
+      "paper_ids": [
+        "10.21203/rs.3.rs-9882260/v1",
+        "10.54254/2753-8818/2026.dl34055"
+      ]
+    },
+    {
+      "action": "blank_summary",
+      "count": 2,
+      "row_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "action": "add_noise_summary",
+      "count": 2,
+      "row_indexes": [
+        2,
+        3
+      ]
+    },
+    {
+      "action": "truncate_title",
+      "count": 2,
+      "row_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "action": "stale_publication_date",
+      "count": 2,
+      "row_indexes": [
+        19,
+        20
+      ]
+    },
+    {
+      "action": "duplicate_rows",
+      "count": 2,
+      "paper_ids": [
+        "10.22214/ijraset.2026.82233",
+        "10.1093/sleep/zsag091.0346"
+      ]
+    }
+  ]
+}

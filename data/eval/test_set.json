@@ -1,0 +1,164 @@
+[
+  {
+    "id": "paper-1-summary",
+    "question_type": "summary",
+    "question": "What is the paper with document type posted-content; abstract snippet: Abstract Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retrieval-augmented knowledge work. High benchmark ... mainly about?",
+    "ground_truth": "Abstract Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retrieval-augmented knowledge work. High benchmark performance, however, does not by itself establish reliability under realistic deployment conditions. This article treats LLM reliability as a pipeline-le...",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ]
+  },
+  {
+    "id": "paper-1-authors",
+    "question_type": "authors",
+    "question": "Who authored the paper with document type posted-content; abstract snippet: Abstract Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retrieval-augmented knowledge work. High benchmark ...?",
+    "ground_truth": "Kushal Budha, Nikesh Lagun",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ]
+  },
+  {
+    "id": "paper-1-date",
+    "question_type": "date",
+    "question": "When was the paper with document type posted-content; abstract snippet: Abstract Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retrieval-augmented knowledge work. High benchmark ... published?",
+    "ground_truth": "2026-06-02",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ]
+  },
+  {
+    "id": "paper-2-summary",
+    "question_type": "summary",
+    "question": "What is the paper with document type journal-article; abstract snippet: Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. However, their ... mainly about?",
+    "ground_truth": "Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. However, their outputs remain vulnerable to hallucination, including factual errors, unsupported claims, spurious citations, and distorted reasoning. Retrieval-augmented generati...",
+    "ground_truth_doc_ids": [
+      "10.54254/2753-8818/2026.dl34055"
+    ]
+  },
+  {
+    "id": "paper-2-authors",
+    "question_type": "authors",
+    "question": "Who authored the paper with document type journal-article; abstract snippet: Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. However, their ...?",
+    "ground_truth": "Haopeng Yang",
+    "ground_truth_doc_ids": [
+      "10.54254/2753-8818/2026.dl34055"
+    ]
+  },
+  {
+    "id": "paper-2-date",
+    "question_type": "date",
+    "question": "When was the paper with document type journal-article; abstract snippet: Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. However, their ... published?",
+    "ground_truth": "2026-06-01",
+    "ground_truth_doc_ids": [
+      "10.54254/2753-8818/2026.dl34055"
+    ]
+  },
+  {
+    "id": "paper-3-summary",
+    "question_type": "summary",
+    "question": "What is the paper with document type journal-article; abstract snippet: Knowledge graphs (KGs) hold facts about the world as connected triples, and they have become a backbone for ... mainly about?",
+    "ground_truth": "Knowledge graphs (KGs) hold facts about the world as connected triples, and they have become a backbone for any system that needs to reason over linked information. The task of Knowledge Graph Question Answering (KGQA) is to map a natural-language question onto the right entity, or set of entities, somewhere inside...",
+    "ground_truth_doc_ids": [
+      "10.22214/ijraset.2026.82233"
+    ]
+  },
+  {
+    "id": "paper-3-authors",
+    "question_type": "authors",
+    "question": "Who authored the paper with document type journal-article; abstract snippet: Knowledge graphs (KGs) hold facts about the world as connected triples, and they have become a backbone for ...?",
+    "ground_truth": "Sohail Khan",
+    "ground_truth_doc_ids": [
+      "10.22214/ijraset.2026.82233"
+    ]
+  },
+  {
+    "id": "paper-3-date",
+    "question_type": "date",
+    "question": "When was the paper with document type journal-article; abstract snippet: Knowledge graphs (KGs) hold facts about the world as connected triples, and they have become a backbone for ... published?",
+    "ground_truth": "2026-05-31",
+    "ground_truth_doc_ids": [
+      "10.22214/ijraset.2026.82233"
+    ]
+  },
+  {
+    "id": "paper-4-summary",
+    "question_type": "summary",
+    "question": "What is the paper with document type journal-article; abstract snippet: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to ... mainly about?",
+    "ground_truth": "Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the u...",
+    "ground_truth_doc_ids": [
+      "10.1093/sleep/zsag091.0346"
+    ]
+  },
+  {
+    "id": "paper-4-authors",
+    "question_type": "authors",
+    "question": "Who authored the paper with document type journal-article; abstract snippet: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to ...?",
+    "ground_truth": "Joseph Cheung, Pengze Li, Anshum Patel, SaiKrishna Vallamchetla, Het Contractor, Hayden Heninger, Cui Tao",
+    "ground_truth_doc_ids": [
+      "10.1093/sleep/zsag091.0346"
+    ]
+  },
+  {
+    "id": "paper-4-date",
+    "question_type": "date",
+    "question": "When was the paper with document type journal-article; abstract snippet: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to ... published?",
+    "ground_truth": "2026-05-08",
+    "ground_truth_doc_ids": [
+      "10.1093/sleep/zsag091.0346"
+    ]
+  },
+  {
+    "id": "paper-5-summary",
+    "question_type": "summary",
+    "question": "What is the paper with document type journal-article; abstract snippet: Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented ... mainly about?",
+    "ground_truth": "Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods. Mental health support systems increasingly rely on large language models (LLMs) due to their capabilities in natural language understand...",
+    "ground_truth_doc_ids": [
+      "10.32473/flairs.39.1.141782"
+    ]
+  },
+  {
+    "id": "paper-5-authors",
+    "question_type": "authors",
+    "question": "Who authored the paper with document type journal-article; abstract snippet: Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented ...?",
+    "ground_truth": "Khoa Pham, Jiacheng Li, Hassan S. Al Khatib, Shahram Rahimi, Noorbakhsh Amiri Golilarz, Andy Perkins",
+    "ground_truth_doc_ids": [
+      "10.32473/flairs.39.1.141782"
+    ]
+  },
+  {
+    "id": "paper-5-date",
+    "question_type": "date",
+    "question": "When was the paper with document type journal-article; abstract snippet: Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented ... published?",
+    "ground_truth": "2026-05-06",
+    "ground_truth_doc_ids": [
+      "10.32473/flairs.39.1.141782"
+    ]
+  },
+  {
+    "id": "paper-6-summary",
+    "question_type": "summary",
+    "question": "What is the paper with document type journal-article; abstract snippet: Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and ... mainly about?",
+    "ground_truth": "Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and expensive computation cost. RAG enhances the factual correctness of Large Language Models (LLMs) by utilizing external knowledge sources; However, the auto-To achieve a good recall, the sys...",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ]
+  },
+  {
+    "id": "paper-6-authors",
+    "question_type": "authors",
+    "question": "Who authored the paper with document type journal-article; abstract snippet: Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and ...?",
+    "ground_truth": "Dr. Sumalatha P, Manoj Kumar",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ]
+  },
+  {
+    "id": "paper-6-date",
+    "question_type": "date",
+    "question": "When was the paper with document type journal-article; abstract snippet: Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and ... published?",
+    "ground_truth": "2026-05-06",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ]
+  }
+]

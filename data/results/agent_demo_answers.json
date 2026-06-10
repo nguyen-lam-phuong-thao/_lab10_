@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is the most recent paper in the corpus about?",
+    "answer": "The most recent paper in the indexed corpus is **\u201cSpeculative Retrieval\u2011Augmented Generation for Cost\u2011Efficient Large Language Model Inference\u201d** (Dr.\u202fSumalatha\u202fP and Manoj\u202fKumar, published 2026\u201105\u201106).  \n\nIt presents a novel **speculative RAG framework** that tackles two key bottlenecks of standard RAG: high inference latency and high computation cost. The system uses a **hybrid retrieval** approach (dense vector search with BGE\u2011small + sparse TF\u2011IDF) to improve recall, then applies **speculative decoding**: a compact draft model (TinyLlama\u20111.1B) generates tentative tokens, and a larger verifier model (Mistral\u20117B) checks their correctness.  \n\nExperiments show a **33% reduction in inference latency** and **29% fewer tokens** compared to a typical 7B baseline, while retaining **94% accuracy** on factoid tasks."
+  },
+  {
+    "question": "Who authored the paper 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation'?",
+    "answer": "The paper **\"Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation\"** was authored by:\n\n- **Ruotong Wang**  \n- **Nyutian Long**  \n- **Shunqi Liu**  \n- **Yuxi Wang**  \n- **Zhen Qi**  \n- **Huajun Zhang**"
+  }
+]
